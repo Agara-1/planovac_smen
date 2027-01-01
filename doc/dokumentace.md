@@ -63,7 +63,7 @@ planovac/
 
 | Problém | Řešení |
 |---|---|
-| `python` není rozpoznán | Python není nainstalovaný nebo není v PATH, spusť instalaci znovu a zaškrtni Add to PATH |
+| `Python was not found` nebo `python` není rozpoznán | `planovac.bat` hledá Python i v obvyklých složkách instalace. Když ho nenajde, není nainstalovaný: nainstaluj ho z python.org a zaškrtni Add to PATH |
 | `No module named 'uloha'` | soubory `.py` nejsou společně ve složce `src` |
 | `No module named 'tkinter'` | v instalaci Pythonu chybí tcl/tk, doplň ho přes Modify |
 | Načíst neukazuje soubory | chybí složka `config` vedle `src` |
