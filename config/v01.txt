@@ -1,0 +1,7 @@
+# V01 Jednoduche planovani
+nastaveni dny=2 od=po procesy=4 rezim=VSE
+lekar jmeno=Adam
+lekar jmeno=Barbora
+obsazeni smena=den pocet=1
+obsazeni smena=noc pocet=1
+pocet kdo=* max=1 za=den

@@ -1,0 +1,37 @@
+JAK ZAČÍT
+1. Tlačítkem Nové začneš nové zadání, tlačítkem Načíst otevřeš hotový příklad.
+2. V nabídce + Přidat vyber Lékař a naklikej jména. Můžeš napsat i vlastní.
+3. Ze stejné nabídky přidej obsazení a pravidla.
+4. Pod tabulkou vidíš, jestli v zadání něco chybí.
+5. Stiskni Start. Rozpisy se ukážou vpravo dole, šipkami mezi nimi listuješ.
+
+TLAČÍTKA
+Upravit nebo dvojklik na řádek: otevře vyplněný formulář.
+Smazat: odstraní vybrané řádky. Víc řádků vybereš s klávesou Ctrl.
+Uložit, Načíst: zadání jako textový soubor ve složce config.
+Start: zahájí hledání.
+Pauza, Resume: pozastaví výpočet a zase ho obnoví.
+Restart: ukončí výpočet a začne znovu podle aktuálního zadání.
+Ukázat výsledky: i během výpočtu ukáže nejlepší dosud uložené rozpisy.
+Do kalendáře: z ukázaného rozpisu udělá každému lékaři soubor .ics s jeho službami.
+Konec: ukončí výpočet i aplikaci.
+
+CO SE PÍŠE DO POLÍČEK
+Čárka odděluje víc hodnot: Adam,Eva. Hvězdička znamená všichni.
+Dny: po ut st ct pa so ne, vsedni, vikend, číslo dne v období (22) nebo rozsah (8-14).
+Směny: den, noc. Když směnu nebo dny vynecháš, platí všechny.
+
+PŘÍKLADY ŘÁDKŮ
+nastaveni dny=7 od=po procesy=4 rezim=LIMIT limit=10
+lekar jmeno=Adam kval=chirurgie
+obsazeni smena=den dny=vikend pocet=2
+nesmi kdo=Barbora dny=po krome=22
+kvalifikace kval=chirurgie min=1
+spolu_ne kdo=Eva,Filip dny=vsedni
+jen_s kdo=David s=Adam,Gabriela
+pocet kdo=* max=1 za=den
+po_sobe kdo=Gabriela smena=noc max=1
+po_smene kdo=* smena=noc nesmi=den
+preferuje kdo=Ivan smena=noc
+
+Co dělaly jednotlivé procesy, najdeš po každém běhu v souboru vystupy/datum_čas/prubeh.log.

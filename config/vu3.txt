@@ -1,0 +1,19 @@
+# VU3 Kvalifikace a vztahy
+nastaveni dny=7 od=po procesy=4 rezim=LIMIT limit=10
+lekar jmeno=Adam kval=chirurgie
+lekar jmeno=Barbora kval=chirurgie
+lekar jmeno=Cyril kval=chirurgie
+lekar jmeno=David
+lekar jmeno=Eva
+lekar jmeno=Filip
+lekar jmeno=Gabriela kval=chirurgie,intenzivni
+lekar jmeno=Hana kval=anesteziologie
+obsazeni smena=den,noc pocet=2
+kvalifikace kval=chirurgie min=1
+pocet kdo=* max=1 za=den
+jen_s kdo=David s=Adam,Gabriela
+spolu_ne kdo=Barbora,Cyril
+nesmi kdo=Eva dny=ut,ct
+nesmi kdo=Filip dny=vikend
+po_sobe kdo=Gabriela smena=noc max=1
+nesmi kdo=Hana smena=noc

@@ -1,0 +1,15 @@
+# VT2 Individualni dostupnost
+nastaveni dny=7 od=po procesy=4 rezim=VSE
+lekar jmeno=Adam
+lekar jmeno=Barbora
+lekar jmeno=Cyril
+lekar jmeno=David
+lekar jmeno=Eva
+obsazeni smena=den,noc pocet=1
+nesmi kdo=Adam dny=po,st
+nesmi kdo=Barbora dny=vikend
+nesmi kdo=Cyril smena=den
+pocet kdo=David min=2 za=tyden
+pocet kdo=Eva max=3 za=tyden
+pocet kdo=* max=1 za=den
+po_smene kdo=* smena=noc nesmi=den

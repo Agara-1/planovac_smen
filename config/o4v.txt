@@ -1,0 +1,25 @@
+# O4V Zmeny v prubehu obdobi, 4 tydny
+nastaveni dny=28 od=po procesy=4 rezim=LIMIT limit=1
+lekar jmeno=Adam
+lekar jmeno=Barbora
+lekar jmeno=Cyril
+lekar jmeno=David
+lekar jmeno=Eva
+lekar jmeno=Filip
+lekar jmeno=Gabriela
+lekar jmeno=Hana
+lekar jmeno=Ivan
+lekar jmeno=Jana
+obsazeni smena=den dny=vsedni pocet=3
+obsazeni smena=den dny=vikend pocet=2
+obsazeni smena=noc pocet=2
+nesmi kdo=Adam dny=8-14
+nesmi kdo=Barbora dny=po krome=22
+nesmi kdo=Cyril smena=noc dny=1-14
+pocet kdo=David max=8 za=obdobi
+spolu_ne kdo=Eva,Filip dny=vsedni
+po_sobe kdo=Gabriela max=3
+pocet kdo=Hana smena=den min=1 za=tyden
+preferuje kdo=Ivan smena=noc
+preferuje kdo=Jana smena=den
+pocet kdo=* max=1 za=den

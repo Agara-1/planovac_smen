@@ -1,0 +1,12 @@
+# R5X Nedostatek personalu
+nastaveni dny=7 od=po procesy=4 rezim=VSE
+lekar jmeno=Adam
+lekar jmeno=Barbora
+lekar jmeno=Cyril
+lekar jmeno=David
+lekar jmeno=Eva
+lekar jmeno=Filip
+obsazeni smena=den,noc pocet=2
+nesmi kdo=Adam,Barbora,Cyril dny=pa   # konference
+nesmi kdo=David dny=pa                # dovolena
+pocet kdo=* max=1 za=den
